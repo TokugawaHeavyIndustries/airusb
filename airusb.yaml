@@ -110,7 +110,13 @@ external_components:
   - source:
       type: local
       path: ./components
+  # Optionally, pull external components from Github directly.
+  # This is useful for non-local ESPHome installations, e.g.
+  # Home Assistant.
+  #  type: git
+  #  url: https://github.com/M-Abozaid/airusb
     components: [usbip]
+
 
 web_server:
   port: 80
